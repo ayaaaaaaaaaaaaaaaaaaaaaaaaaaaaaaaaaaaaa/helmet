@@ -4,7 +4,7 @@
 
 🏆 **1st Place, TSYP14 Edge IoT Challenge** (IEEE CAS Tunisia Chapter), Yasmine Hammamet, December 2026.
 
-**Author:** Amine Mhalla Dit Aounallah (AI: data, model, embedded inference, dashboard), with a teammate on the IoT side.
+**Author:** ieee eniso sb
 **Team:** IEEE ENISo Student Branch, National Engineering School of Sousse (ENISo), University of Sousse, Tunisia.
 
 ---
@@ -154,4 +154,4 @@ Both datasets are CC BY 4.0:
 
 ---
 
-*Smart Safety Helmet, by Amine Mhalla Dit Aounallah and team, IEEE ENISo Student Branch, ENISo, University of Sousse, Tunisia.*
+*Smart Safety Helmet, by Aya ben abdallah and team, IEEE ENISo Student Branch, ENISo, University of Sousse, Tunisia.*
